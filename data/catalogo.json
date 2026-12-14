@@ -1,0 +1,827 @@
+[
+  {
+    "id": "MAT-001",
+    "code": "I-01",
+    "name": "Administración y los sistemas de información",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-001",
+        "type": "Actividad 1",
+        "title": "Gestor de Organizaciones Digitales",
+        "description": "Otorgada por comprender con claridad la dinámica operativa de las empresas digitales líderes, identificando el uso de la tecnología y sus beneficios para el desarrollo de las actividades organizacionales y reconociendo su valor en la eficiencia de los procesos.",
+        "image": "assets/insignias/I-01_A1_Administración y los sistemas de información.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-002",
+        "type": "Actividad 2",
+        "title": "Analista de Datos e Inteligencia Artificial",
+        "description": "Otorgada por utilizar eficazmente la inteligencia artificial como asistente de negocios para el análisis de reportes y métricas de desempeño, demostrando criterio y visión analítica para priorizar acciones de mejora y sustentar decisiones organizacionales.",
+        "image": "assets/insignias/I-01_A2_Administración y los sistemas de información.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-003",
+        "type": "Proyecto modular e integrador",
+        "title": "Consultor en Transformación Digital y Ciberseguridad",
+        "description": "Máximo galardón del curso, otorgado por identificar con precisión vulnerabilidades operativas en el manejo de la información, formular directrices efectivas de ciberseguridad empresarial y articular una destacada defensa ejecutiva sobre el impacto ético y estratégico de la tecnología en las organizaciones.",
+        "image": "assets/insignias/I-01_PMI_Administración y los sistemas de información.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-002",
+    "code": "I-02",
+    "name": "Análisis de la realidad mexicana y métodos de investigación",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-004",
+        "type": "Actividad 1",
+        "title": "Observador del Entorno Nacional",
+        "description": "Otorgada por demostrar una sólida comprensión de la realidad mexicana al clasificar con precisión fenómenos sociales, económicos y políticos, articular hitos históricos clave y distinguir con claridad las funciones de los poderes del Estado en la vida pública contemporánea.",
+        "image": "assets/insignias/I-02_A1_Análisis de la realidad mexicana y métodos de investigación.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-005",
+        "type": "Actividad 2",
+        "title": "Analista de Datos Comunitarios",
+        "description": "Otorgada por evidenciar dominio en la lectura e interpretación de datos e indicadores socioeconómicos, demostrando capacidad analítica para identificar situaciones de empleo, pobreza y brechas de desigualdad en el entorno social.",
+        "image": "assets/insignias/I-02_A2_Análisis de la realidad mexicana y métodos de investigación.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-006",
+        "type": "Proyecto modular e integrador",
+        "title": "Investigador Social en Acción",
+        "description": "Máxima distinción del curso, otorgada por diseñar una propuesta metodológica integral y ética ante un problema real de la comunidad, sustentando con rigor la formulación del problema, la técnica de recopilación de datos y una destacada defensa ejecutiva en video.",
+        "image": "assets/insignias/I-02_PMI_Análisis de la realidad mexicana y métodos de investigación.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-003",
+    "code": "I-03",
+    "name": "Análisis Integral de México: economía, política y derecho",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-007",
+        "type": "Actividad 1",
+        "title": "Estratega Sociopolítico",
+        "description": "Otorgada por demostrar un análisis crítico y fundamentado sobre la influencia de los actores políticos, gubernamentales, comerciales y de la ciudadanía digital en el ecosistema empresarial mexicano, estableciendo con éxito la interacción entre gobernanza, participación social y desarrollo de negocios digitales.",
+        "image": "assets/insignias/I-03_A1_Análisis Integral de México_ economía, política y derecho.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-008",
+        "type": "Actividad 2",
+        "title": "Analista Económico Prospectivo",
+        "description": "Otorgada por evaluar eficazmente el impacto de indicadores macroeconómicos y tendencias de comercio digital en México, demostrando juicio crítico, capacidad de formulación de rutas de decisión estratégicas y validación reflexiva ante escenarios de oportunidad y riesgo.",
+        "image": "assets/insignias/I-03_A2_Análisis Integral de México_ economía, política y derecho.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-009",
+        "type": "Proyecto modular e integrador",
+        "title": "Consultor Estratégico Integral",
+        "description": "Máximo reconocimiento del curso, otorgado por integrar con rigor analítico las dimensiones jurídica, política, económica, tecnológica y social en el diagnóstico de México. Reconoce la formulación de una solución viable, responsable y ética de expansión, así como su sobresaliente defensa ejecutiva fundamentada.",
+        "image": "assets/insignias/I-03_PMI_Análisis Integral de México_ economía, política y derecho.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-004",
+    "code": "I-04",
+    "name": "Administración y herramientas estadísticas",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-010",
+        "type": "Actividad 1",
+        "title": "Estratega en Gestión Organizacional",
+        "description": "Otorgada por demostrar dominio en la estructuración de procesos operativos y áreas funcionales de un negocio, formulando con éxito objetivos estratégicos bajo la metodología SMART y fundamentando la toma de decisiones para impulsar el crecimiento empresarial.",
+        "image": "assets/insignias/I-04_A1_Administración y herramientas estadísticas.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-011",
+        "type": "Actividad 2",
+        "title": "Analista de Datos Descriptivos",
+        "description": "Otorgada por procesar, sintetizar e interpretar datos comerciales mediante tablas de frecuencia, medidas de tendencia central y dispersión, comunicando patrones y comportamientos de demanda a través de representaciones gráficas efectivas.",
+        "image": "assets/insignias/I-04_A2_Administración y herramientas estadísticas (1).png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-012",
+        "type": "Proyecto modular e integrador",
+        "title": "Consultor en Analítica & Modelos Predictivos",
+        "description": "Máxima distinción del curso, otorgada por evaluar rigurosamente escenarios de incertidumbre y riesgo empresarial mediante simulación y modelos predictivos, integrando la inteligencia artificial en la optimización funcional del negocio y demostrando una sobresaliente defensa ejecutiva en video.",
+        "image": "assets/insignias/I-04_PMI_Administración y herramientas estadísticas.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-005",
+    "code": "I-05",
+    "name": "Investigación y pedagogía: fundamentos para la educación",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-013",
+        "type": "Actividad 1",
+        "title": "Crítico Epistemológico y Curador Digital",
+        "description": "Otorgada por contrastar rigurosamente la confiabilidad y calidad de fuentes cualitativas y cuantitativas generadas por inteligencia artificial, adoptando una postura crítica, fundamentada y responsable para la selección de información en la preparación pedagógica.",
+        "image": "assets/insignias/I-05_A1_Investigación y pedagogía_ fundamentos para la educación.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-014",
+        "type": "Actividad 2",
+        "title": "Diseñador de Investigación Educativa",
+        "description": "Otorgada por estructurar con rigor metodológico un proyecto de indagación social-educativa, delimitando el problema central, formulando preguntas pertinentes y estableciendo salvaguardas éticas y de privacidad de datos para la toma de decisiones informadas.",
+        "image": "assets/insignias/I-05_A2_Investigación y pedagogía_ fundamentos para la educación.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-015",
+        "type": "Proyecto modular e integrador",
+        "title": "Innovador Pedagógico Digital",
+        "description": "Máxima distinción del curso, otorgada por articular una propuesta pedagógica transformadora y activa ante retos educativos reales, adaptando con juicio crítico soluciones asistidas por IA generativa y defendiendo con excelencia profesional sus aprendizajes en video.",
+        "image": "assets/insignias/I-05_PMI_Investigación y pedagogía_ fundamentos para la educación.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-006",
+    "code": "I-06",
+    "name": "Investigación aplicada a la administración",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-016",
+        "type": "Actividad 1",
+        "title": "Estratega de Flujo Organizacional",
+        "description": "Otorgada por analizar eficazmente la articulación y flujo de trabajo entre áreas funcionales operativas, diagnosticando las causas raíz de incidencias en los procesos de entrega y estructurando un plan de acción organizado para la mejora continua del servicio.",
+        "image": "assets/insignias/I-06_A1_Investigación aplicada a la administración.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-017",
+        "type": "Actividad 2",
+        "title": "Arquitecto de Protocolos de Investigación",
+        "description": "Otorgada por formular con rigor metodológico un protocolo de indagación empresarial, transformando problemas operativos en preguntas detonantes y objetivos SMART, enriquecidos mediante la consulta crítica y fundamentada con herramientas de inteligencia artificial.",
+        "image": "assets/insignias/I-06_A2_Investigación aplicada a la administración.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-018",
+        "type": "Proyecto modular e integrador",
+        "title": "Consultor en Business Analytics y Mejora Continua",
+        "description": "Máxima distinción del curso, otorgada por diseñar instrumentos estructurados de medición organizacional, vincular datos de percepción con indicadores clave de desempeño (KPIs) y sustentar con excelencia una propuesta de optimización mediante una destacada defensa ejecutiva en video.",
+        "image": "assets/insignias/I-06_PMI_Investigación aplicada a la administración.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-007",
+    "code": "I-07",
+    "name": "Programación aplicada a la mejora de procesos",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-019",
+        "type": "Actividad 1",
+        "title": "Diseñador de Procesos y Lógica Computacional",
+        "description": "Otorgada por estructurar y estandarizar flujos operativos mediante diagramación formal, aplicando pensamiento algorítmico y pseudocódigo para automatizar la validación de información y proponer mejoras preventivas en la gestión de procesos.",
+        "image": "assets/insignias/I-07_A1_Programación aplicada a la mejora de procesos.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-020",
+        "type": "Actividad 2",
+        "title": "Analista en Métodos y Causa Raíz",
+        "description": "Otorgada por analizar variaciones críticas en tiempos operativos de un proceso, categorizar con rigor metodológico las causas raíz mediante diagramas de causa-efecto (Ishikawa) y diseñar propuestas viables orientadas a la eficiencia y consistencia organizacional.",
+        "image": "assets/insignias/I-07_A2_Programación aplicada a la mejora de procesos.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-021",
+        "type": "Proyecto modular e integrador",
+        "title": "Desarrollador en Automatización de Procesos",
+        "description": "Máxima distinción del curso, otorgada por desarrollar, probar e integrar algoritmos y scripts en Python para la consulta y automatización de flujos operativos, demostrando visión técnica y articulando con excelencia profesional el impacto de la programación en una defensa ejecutiva en video.",
+        "image": "assets/insignias/I-07_PMI_Programación aplicada a la mejora de procesos.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-008",
+    "code": "I-08",
+    "name": "Derecho y metodología de la investigación",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-022",
+        "type": "Actividad 1",
+        "title": "Defensor del Marco Normativo Digital",
+        "description": "Otorgada por analizar eficazmente problemáticas del entorno digital desde la perspectiva jurídica, fundamentando la toma de decisiones en la jerarquía normativa mexicana y promoviendo la protección responsable de los derechos digitales y la privacidad de los usuarios.",
+        "image": "assets/insignias/I-08_A1_Derecho y metodología de la investigación.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-023",
+        "type": "Actividad 2",
+        "title": "Estratega en Regulación & Compliance",
+        "description": "Otorgada por comprender el papel regulatorio de los poderes del Estado y sus organismos en los proyectos tecnológicos, anticipando responsabilidades jurídicas y fundamentando la elección de la figura jurídica óptima para una operación empresarial segura y conforme a la ley.",
+        "image": "assets/insignias/I-08_A2_Derecho y metodología de la investigación.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-024",
+        "type": "Proyecto modular e integrador",
+        "title": "Investigador Jurídico Digital",
+        "description": "Máxima distinción del curso, otorgada por estructurar con rigor metodológico una investigación jurídica aplicada, contrastando con sentido crítico fuentes formales frente a información de inteligencia artificial y sustentando con excelencia profesional sus conclusiones en una defensa ejecutiva en video.",
+        "image": "assets/insignias/I-08_PMI_Derecho y metodología de la investigación.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-009",
+    "code": "I-09",
+    "name": "Contabilidad y entorno económico",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-025",
+        "type": "Actividad 1",
+        "title": "Estratega en Entorno Económico & Normativa",
+        "description": "Otorgada por analizar con solvencia el entorno macroeconómico y las oportunidades del nearshoring en sectores clave, distinguiendo el rol de los agentes económicos y clasificando con rigor el marco contable y fiscal mexicano para la toma de decisiones empresariales.",
+        "image": "assets/insignias/I-09_A1_Contabilidad y entorno económico.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-026",
+        "type": "Actividad 2",
+        "title": "Gestor de Mercados & Contabilidad Digital",
+        "description": "Otorgada por diagnosticar las fuerzas de oferta y demanda en la fijación de precios, asociar con precisión transacciones comerciales con sus cuentas contables y fundamentar el cumplimiento tributario mediante CFDI 4.0 y contabilidad electrónica.",
+        "image": "assets/insignias/I-09_A2_Contabilidad y entorno económico.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-027",
+        "type": "Proyecto modular e integrador",
+        "title": "Consultor Financiero & Diagnóstico Estratégico",
+        "description": "Máxima distinción del curso, otorgada por estructurar y cuadrar estados financieros conforme a NIF, evaluar el impacto de variables macroeconómicas mediante un análisis FODA estratégico y sustentar con excelencia la importancia de la información financiera en una destacada defensa ejecutiva en video.",
+        "image": "assets/insignias/I-09_PMI_Contabilidad y entorno económico.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-010",
+    "code": "I-10",
+    "name": "Fundamentos del derecho civil y penal",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-028",
+        "type": "Actividad 1",
+        "title": "Garante Constitucional & Principios Procesales",
+        "description": "Otorgada por distinguir con precisión los ámbitos civil y penal en controversias sucesorias, analizando los criterios de validez de la norma punitiva y fundamentando la observancia estricta del debido proceso y los derechos humanos bajo el marco constitucional mexicano.",
+        "image": "assets/insignias/I-10_A1_Fundamentos del derecho civil y penal.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-029",
+        "type": "Actividad 2",
+        "title": "Analista de Tipicidad & Derechos de la Personalidad",
+        "description": "Otorgada por valorar rigurosamente los atributos de la persona y la protección jurídica de datos personales frente a inconsistencias documentales, encuadrando con exactitud técnica los elementos del hecho delictivo y la tipicidad penal.",
+        "image": "assets/insignias/I-10_A2_Fundamentos del derecho civil y penal.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-030",
+        "type": "Proyecto modular e integrador",
+        "title": "Consultor Integral en Derecho Familiar & Dogmática Penal",
+        "description": "Máxima distinción del curso, otorgada por resolver integralmente controversias del derecho de familia respecto a filiación, concubinato y deberes alimentarios, integrando con solvencia dogmática las causas de exclusión del delito en una destacada defensa jurídica en video.",
+        "image": "assets/insignias/I-10_PMI_Fundamentos del derecho civil y penal.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-011",
+    "code": "I-11",
+    "name": "Matemáticas aplicadas a la contabilidad",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-031",
+        "type": "Actividad 1",
+        "title": "Analista de Flujos & Proporciones Financieras",
+        "description": "Otorgada por clasificar y procesar con rigor matemático los flujos de ingresos y egresos de un negocio, determinando la estructura porcentual del gasto operativo e integrando reportes financieros con soporte gráfico para fundamentar el diagnóstico económico.",
+        "image": "assets/insignias/I-11_A1_Matemáticas aplicadas a la contabilidad.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-032",
+        "type": "Actividad 2",
+        "title": "Gestor de Ecuaciones Fiscales & Partida Doble",
+        "description": "Otorgada por aplicar el modelado algebraico para desglosar importes y cargas impositivas de IVA, calcular con exactitud retenciones fiscales en medios digitales y registrar transacciones comerciales respetando la dualidad contable.",
+        "image": "assets/insignias/I-11_A2_Matemáticas aplicadas a la contabilidad.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-033",
+        "type": "Proyecto modular e integrador",
+        "title": "Modelador Matemático-Contable & Regla de Cramer",
+        "description": "Máxima distinción del curso, otorgada por comprobar y validar la ecuación contable fundamental, resolver sistemas de ecuaciones lineales aplicados a inventarios mediante la Regla de Cramer y sustentar con excelencia la integración cuantitativa-financiera en una destacada defensa ejecutiva en video.",
+        "image": "assets/insignias/I-11_PMI_Matemáticas aplicadas a la contabilidad.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-012",
+    "code": "I-12",
+    "name": "International Economic II",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-034",
+        "type": "Actividad 1",
+        "title": "Global Forex & Trade Strategist",
+        "description": "Awarded for demonstrating analytical rigor in evaluating foreign exchange fluctuations, trade balance dynamics, and price adjustments, formulating well-supported macroeconomic diagnoses to optimize international business operations.",
+        "image": "assets/insignias/I-12_A1_International Economic II.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-035",
+        "type": "Actividad 2",
+        "title": "International Financial Markets Analyst",
+        "description": "Awarded for analyzing international currency and asset markets, identifying strategic alternatives across global financial institutions, and delivering sound, risk-conscious financial recommendations for cross-border corporate expansion.",
+        "image": "assets/insignias/I-12_A2_International Economic II.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-036",
+        "type": "Proyecto modular e integrador",
+        "title": "Strategic Risk & Macroeconomic Consultant",
+        "description": "Highest course distinction, awarded for assessing complex macroeconomic scenarios and interest/exchange rate risks, formulating a comprehensive international hedging and competitiveness strategy, and delivering an outstanding executive video presentation.",
+        "image": "assets/insignias/I-12_PMI_International Economic II.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-013",
+    "code": "I-13",
+    "name": "Introduction to International Law",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-037",
+        "type": "Actividad 1",
+        "title": "Public International Law & Cooperation Analyst",
+        "description": "Awarded for identifying and classifying foundational principles of public international law, treaties, and intergovernmental cooperation frameworks, providing sound legal assessments to guide corporate cross-border expansion.",
+        "image": "assets/insignias/I-13_A1_Introduction to International Law.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-038",
+        "type": "Actividad 2",
+        "title": "Cross-Border IP & Trade Compliance Specialist",
+        "description": "Awarded for analyzing cross-border commercial relationships, safeguarding intellectual property across jurisdictions, and structuring preventive legal recommendations regarding governing law and dispute jurisdiction.",
+        "image": "assets/insignias/I-13_A2_Introduction to International Law.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-039",
+        "type": "Proyecto modular e integrador",
+        "title": "International Contracts & Dispute Strategist",
+        "description": "Highest course distinction, awarded for mastering the operational and contractual architecture of international trade, designing proactive dispute resolution mechanisms, and delivering an outstanding executive video presentation.",
+        "image": "assets/insignias/I-13_PMI_Introduction to International Law.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-014",
+    "code": "I-14",
+    "name": "Doing Business in Europe",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-040",
+        "type": "Actividad 1",
+        "title": "European Consumer & Market Analyst",
+        "description": "Awarded for conducting a rigorous comparative assessment of European consumer behaviors, economic environments, and cultural drivers, delivering strategic product adaptation proposals and a solid market entry recommendation.",
+        "image": "assets/insignias/I-14_A1_Doing Business in Europe.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-041",
+        "type": "Actividad 2",
+        "title": "EU Integration & Regulatory Advisor",
+        "description": "Awarded for evaluating the mechanisms of the European single market and EU regulatory frameworks, identifying compliance requirements and formulating actionable advisory strategies for seamless cross-border expansion.",
+        "image": "assets/insignias/I-14_A2_Doing Business in Europe.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-042",
+        "type": "Proyecto modular e integrador",
+        "title": "European Market-Entry Strategist",
+        "description": "European Market-Entry Strategist Highest course distinction, awarded for integrating commercial indicators, legal standards, and regional trade agreements into a viable European market-entry strategy, supported by an outstanding executive video presentation.",
+        "image": "assets/insignias/I-14_PMI_Doing Business in Europe.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-015",
+    "code": "I-15",
+    "name": "Doing Business in Latin America and the Caribbean",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-043",
+        "type": "Actividad 1",
+        "title": "Regional Market & Consumer Analyst",
+        "description": "Awarded for conducting a comprehensive economic and cultural analysis of Latin America and the Caribbean, comparing consumer behaviors between mainland and island markets, and identifying actionable business opportunities for regional brand expansion.",
+        "image": "assets/insignias/I-15_A1_Doing Business in Latin America and the Caribbean.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-044",
+        "type": "Actividad 2",
+        "title": "Regional Integration & Trade Agreement Specialist",
+        "description": "Awarded for mapping multilateral integration mechanisms, evaluating the strategic role of regional trade agencies, and delivering an executive brief that outlines trade advantages and market-entry conditions in Latin America and the Caribbean.",
+        "image": "assets/insignias/I-15_A2_Doing Business in Latin America and the Caribbean.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-045",
+        "type": "Proyecto modular e integrador",
+        "title": "Latin American Expansion Strategist",
+        "description": "Highest course distinction, awarded for designing a robust international expansion proposal leveraging bilateral trade agreements and regional policies to position a commercial brand, supported by an outstanding executive video presentation.",
+        "image": "assets/insignias/I-15_PMI_Doing Business in Latin America and the Caribbean.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-016",
+    "code": "I-16",
+    "name": "IA para la Vida Profesional",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-046",
+        "type": "Actividad 1",
+        "title": "Estratega en Aprendizaje Aumentado",
+        "description": "Otorgada por evaluar y contrastar con criterio propio asistentes de inteligencia artificial, interactuar con eficacia en tutorías guiadas y estructurar un sistema personal de estudio autónomo basado en recuperación activa y repaso espaciado.",
+        "image": "assets/insignias/I-16_A1_IA para la Vida Profesonal.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-047",
+        "type": "Actividad 2",
+        "title": "Creador Crítico y Comunicación Aumentada",
+        "description": "Otorgada por validar críticamente información generada por IA frente a fuentes confiables, salvaguardar la autoría y propiedad intelectual, y diseñar narrativas visuales de impacto formativo mediante la co-creación y curaduría multimedia.",
+        "image": "assets/insignias/I-16_A2_IA para la Vida Profesonal.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-048",
+        "type": "Proyecto modular e integrador",
+        "title": "Líder en Ecosistemas Profesionales y Ética de IA",
+        "description": "Máxima distinción del curso, otorgada por articular un ecosistema de trabajo asistido por IA para potenciar la productividad y empleabilidad, diseñar protocolos de seguridad y uso ético de datos, y sustentar con excelencia su criterio humano en una destacada defensa ejecutiva en video.",
+        "image": "assets/insignias/I-16_PMI_IA para la Vida Profesonal.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-017",
+    "code": "I-17",
+    "name": "Psicología y matemáticas para el aprendizaje",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-049",
+        "type": "Actividad 1",
+        "title": "Diseñador Instruccional y Carga Cognitiva",
+        "description": "Otorgada por analizar críticamente premisas educativas mediante lógica formal, identificar factores cognitivos y neurocientíficos que impactan la atención y la memoria de trabajo, y diseñar infografías con recomendaciones fundamentadas para reducir la sobrecarga cognitiva en ambientes virtuales de aprendizaje.",
+        "image": "assets/insignias/I-17_A1_Psicología y matemáticas para el aprendizaje.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-050",
+        "type": "Actividad 2",
+        "title": "Mediador de Tendencias y Estrategias de Estudio",
+        "description": "Otorgada por articular estrategias de estudio sustentadas en la motivación, la memoria y la regulación emocional, modelando matemáticamente la progresión del desempeño académico mediante funciones lineales y sustentando decisiones educativas basadas en proyecciones cuantitativas.",
+        "image": "assets/insignias/I-17_A2_Psicología y matemáticas para el aprendizaje.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-051",
+        "type": "Proyecto modular e integrador",
+        "title": "Analista Sociométrico y Dinámica Grupal",
+        "description": "Máxima distinción del curso, otorgada por diagnosticar la estructura social y relacional de un grupo mediante sociogramas y matrices algebraicas, resolver sistemas de ecuaciones vinculados a la dinámica colectiva y presentar con excelencia una propuesta de intervención socioemocional en una destacada defensa ejecutiva en video.",
+        "image": "assets/insignias/I-17_PMI_Psicología y matemáticas para el aprendizaje.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-018",
+    "code": "I-18",
+    "name": "Análisis de datos con estadística y cálculo",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-052",
+        "type": "Actividad 1",
+        "title": "Analista de Límites y Estadística Descriptiva",
+        "description": "Otorgada por analizar rigurosamente el comportamiento de funciones y límites algebraicos mediante GeoGebra y scripts de Python, calculando e interpretando con precisión medidas de tendencia central y dispersión para caracterizar la demanda de pedidos.",
+        "image": "assets/insignias/I-18_A1_Análisis de datos con estadística y cálculo.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-053",
+        "type": "Actividad 2",
+        "title": "Especialista en Razón de Cambio y Optimización",
+        "description": "Otorgada por aplicar con solvencia las reglas del cálculo diferencial para determinar tasas de variación instantánea en tiempos de preparación operativa y resolver problemas de optimización mediante el cálculo de máximos y puntos críticos.",
+        "image": "assets/insignias/I-18_A2_Análisis de datos con estadística y cálculo.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-054",
+        "type": "Proyecto modular e integrador",
+        "title": "Científico de Datos en Simulación y Correlación",
+        "description": "Máxima distinción del curso, otorgada por cuantificar probabilidades de eventos aleatorios, ejecutar simulaciones computacionales de procesos en Python y correlacionar variables operativas para sustentar decisiones estratégicas en una destacada defensa ejecutiva en video.",
+        "image": "assets/insignias/I-18_PMI_Análisis de datos con estadística y cálculo.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-019",
+    "code": "I-19",
+    "name": "Investigación cuantitativa con cálculo",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-055",
+        "type": "Actividad 1",
+        "title": "Analista de Calidad y Tendencia Central",
+        "description": "Otorgada por analizar rigurosamente muestras de producción en hojas de cálculo, procesando con exactitud medidas de tendencia central e interpretando representaciones gráficas frente a parámetros ideales para evaluar la consistencia en el control de calidad.",
+        "image": "assets/insignias/I-19_A1_Investigación cuantitativa con cálculo.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-056",
+        "type": "Actividad 2",
+        "title": "Especialista en Optimización y Puntos Críticos",
+        "description": "Otorgada por aplicar con precisión las reglas del cálculo diferencial para modelar funciones operativas en GeoGebra, determinando el punto crítico mínimo mediante la derivada para calibrar maquinaria y optimizar tolerancias de fabricación.",
+        "image": "assets/insignias/I-19_A2_Investigación cuantitativa con cálculo.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-057",
+        "type": "Proyecto modular e integrador",
+        "title": "Consultor en Ingeniería de Procesos Cuantitativos",
+        "description": "Máxima distinción del curso, otorgada por integrar el análisis empírico de datos con la optimización del cálculo diferencial, fundamentando decisiones operativas de mejora continua y sustentando con excelencia su propuesta en una destacada defensa técnica en video.",
+        "image": "assets/insignias/I-19_PMI_Investigación cuantitativa con cálculo.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-020",
+    "code": "I-20",
+    "name": "Comunicación y Pensamiento Crítico",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-058",
+        "type": "Actividad 1",
+        "title": "Explorador del Conocimiento & Verificación",
+        "description": "Otorgada por analizar críticamente los tipos de conocimiento humano, aplicar estrategias de comprensión lectora y comunicación asertiva en la resolución de confusiones, y fundamentar la búsqueda de información académica en fuentes confiables.",
+        "image": "assets/insignias/I-20_A1_Comunicación y Pensamiento Crítico.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-059",
+        "type": "Actividad 2",
+        "title": "Redactor Argumentativo & Análisis Social",
+        "description": "Otorgada por construir textos argumentativos coherentes y estructurados sobre problemáticas sociales, utilizando la inteligencia artificial para retroalimentar la redacción y respaldando su postura con datos e indicadores abiertos confiables.",
+        "image": "assets/insignias/I-20_A2_Comunicación y Pensamiento Crítico.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-060",
+        "type": "Proyecto modular e integrador",
+        "title": "Estratega en Comunicación Social & Pensamiento Crítico",
+        "description": "Máxima distinción del curso, otorgada por diseñar una campaña de comunicación social ética e interactiva, combatiendo la desinformación mediática mediante verificación analítica y demostrando pensamiento crítico y responsabilidad digital en una destacada defensa en video.",
+        "image": "assets/insignias/I-20_PMI_Comunicación y Pensamiento Crítico.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-021",
+    "code": "I-21",
+    "name": "Fundamentos de calidad y química en ingeniería",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-061",
+        "type": "Actividad 1",
+        "title": "Inspector de Calidad y Materiales Industriales",
+        "description": "Otorgada por analizar variaciones dimensionales en piezas de manufactura frente a tolerancias críticas, evaluar las propiedades físicas y químicas de polímeros industriales y aplicar el ciclo PDCA para estandarizar parámetros térmicos y asegurar la calidad del producto.",
+        "image": "assets/insignias/I-21_A1_Fundamentos de calidad y química en ingeniería.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-062",
+        "type": "Actividad 2",
+        "title": "Especialista en Causa Raíz y Capacidad de Proceso",
+        "description": "Otorgada por priorizar y diagnosticar fallas de manufactura mediante Diagramas de Pareto e Ishikawa, así como interpretar rigurosamente los índices de capacidad del proceso (Cp y Cpk) para sustentar la estabilidad y control estadístico en la producción.",
+        "image": "assets/insignias/I-21_A2_Fundamentos de calidad y química en ingeniería.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-063",
+        "type": "Proyecto modular e integrador",
+        "title": "Ingeniero en Ecoeficiencia y Mejora Continua",
+        "description": "Máxima distinción del curso, otorgada por integrar el balance de masa y rendimiento químico con la satisfacción del cliente, monitorear indicadores clave de calidad y sostenibilidad industrial, y sustentar con excelencia mejoras operativas en una destacada defensa ejecutiva en video.",
+        "image": "assets/insignias/I-21_PMI_Fundamentos de calidad y química en ingeniería.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-022",
+    "code": "I-22",
+    "name": "Historia y sociología de la educación",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-064",
+        "type": "Actividad 1",
+        "title": "Historiador del Pensamiento Pedagógico",
+        "description": "Otorgada por analizar críticamente la evolución histórica de la educación desde la Antigüedad hasta el Renacimiento, distinguiendo permanencias y rupturas metodológicas frente al uso de herramientas digitales y adaptando con solvencia propuestas de innovación docente enriquecidas con inteligencia artificial.",
+        "image": "assets/insignias/I-22_A1_Historia y sociología de la educación.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-065",
+        "type": "Actividad 2",
+        "title": "Promotor de Equidad y Convivencia Digital",
+        "description": "Otorgada por fundamentar la función socializadora y formativa de la escuela, identificando brechas de acceso que generan desigualdad educativa y estableciendo acuerdos de ciberseguridad, ética y protección de la privacidad en entornos virtuales de aprendizaje.",
+        "image": "assets/insignias/I-22_A2_Historia y sociología de la educación.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-066",
+        "type": "Proyecto modular e integrador",
+        "title": "Líder en Innovación y Modelos Híbridos",
+        "description": "Máxima distinción del curso, otorgada por diseñar una propuesta integral de transformación escolar bajo un modelo híbrido en Edulab, demostrando liderazgo digital, preservación de la identidad comunitaria y una sobresaliente defensa pedagógica en video orientada a la inclusión y sostenibilidad educativa.",
+        "image": "assets/insignias/I-22_PMI_Historia y sociología de la educación.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-023",
+    "code": "I-23",
+    "name": "Investigación aplicada al derecho laboral",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-067",
+        "type": "Actividad 1",
+        "title": "Defensor de Principios Laborales Digitales",
+        "description": "Otorgada por analizar rigurosamente los principios fundamentales del derecho laboral mexicano frente a los retos de la economía digital y el trabajo en plataformas, identificando condiciones laborales dignas y la primacía de la realidad más allá del uso de herramientas tecnológicas.",
+        "image": "assets/insignias/I-23_A1_Investigación aplicada al derecho laboral.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-068",
+        "type": "Actividad 2",
+        "title": "Especialista en Teletrabajo y Protección de Datos",
+        "description": "Otorgada por diagnosticar los elementos de validez de la relación laboral en esquemas de trabajo remoto, formulando directrices claras para el cumplimiento de las condiciones de teletrabajo y salvaguardando con criterio ético la privacidad y protección de datos personales del trabajador.",
+        "image": "assets/insignias/I-23_A2_Investigación aplicada al derecho laboral.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-069",
+        "type": "Proyecto modular e integrador",
+        "title": "Investigador en Justicia Laboral y Negociación Colectiva",
+        "description": "Máxima distinción del curso, otorgada por estructurar con rigor metodológico una investigación jurídica aplicada a conflictos de la economía digital, integrando derechos colectivos, conciliación laboral y transparencia algorítmica en una sobresaliente defensa ejecutiva en video.",
+        "image": "assets/insignias/I-23_PMI__Investigación aplicada al derecho laboral.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-024",
+    "code": "I-24",
+    "name": "Pensamiento matemático y ciencias",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-070",
+        "type": "Actividad 1",
+        "title": "Explorador Cuantitativo del Mundo Natural",
+        "description": "Otorgada por cuantificar y analizar fenómenos biológicos mediante operaciones con números reales, clasificar organismos según su reino y niveles de organización biológica, y modelar simbólicamente el crecimiento natural a través de expresiones algebraicas.",
+        "image": "assets/insignias/I-24_A1_Pensamiento matemático y ciencias.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-071",
+        "type": "Actividad 2",
+        "title": "Modelador Celular & Dinámica Poblacional",
+        "description": "Otorgada por interpretar proporciones y porcentajes en poblaciones ecológicas, caracterizar los organelos y procesos vitales de la célula con apoyo de inteligencia artificial, y proyectar el crecimiento de especies mediante ecuaciones lineales.",
+        "image": "assets/insignias/I-24_A2_Pensamiento matemático y ciencias.png",
+        "status": "Disponible"
+      },
+      {
+        "id": "INS-072",
+        "type": "Proyecto modular e integrador",
+        "title": "Científico Ambiental & Modelador Ecológico",
+        "description": "Máxima distinción del curso, otorgada por analizar el impacto de factores ambientales en la biodiversidad, representar los procesos metabólicos de obtención de energía celular y sustentar modelos matemáticos predictivos de ecosistemas en una destacada defensa en video.",
+        "image": "assets/insignias/I-24_PMI_Pensamiento matemático y ciencias.png",
+        "status": "Disponible"
+      }
+    ]
+  },
+  {
+    "id": "MAT-025",
+    "code": "I-25",
+    "name": "Fundamentos de química y estática",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-073",
+        "type": "Actividad 1",
+        "title": "Analista de Materiales & Equilibrio Estructural",
+        "description": "Otorgada por evaluar con rigor técnico las propiedades mecánicas y enlaces químicos de materiales industriales para fundamentar su selección, comprobando la estabilidad estructural mediante diagramas de cuerpo libre y condiciones de equilibrio de fuerzas.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-074",
+        "type": "Actividad 2",
+        "title": "Especialista en Reacciones, Torque & Control de Procesos",
+        "description": "Otorgada por balancear ecuaciones químicas aplicadas a procesos industriales, analizar el momento de fuerza para validar la seguridad de estructuras rígidas y gestionar el control de soluciones, medición de pH y resguardo digital de datos de monitoreo.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-075",
+        "type": "Proyecto modular e integrador",
+        "title": "Ingeniero en Sistemas Estructurales & Industria 4.0",
+        "description": "Máxima distinción del curso, otorgada por integrar el análisis de estabilidad, distribución de cargas y resistencia fisicoquímica de materiales en propuestas de monitoreo digital para la Industria 4.0, sustentando con excelencia sus hallazgos en una destacada defensa ejecutiva en video.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
+  }
+]

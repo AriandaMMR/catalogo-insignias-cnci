@@ -1,0 +1,7 @@
+# Archivos administrativos privados: no publicar el Excel maestro
+*.xlsx
+*.xls
+*.xlsm
+~$*.xlsx
+.DS_Store
+Thumbs.db

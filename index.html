@@ -1,0 +1,124 @@
+
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+        name="description"
+        content="Catálogo de insignias académicas para docentes."
+    >
+
+    <title>Catálogo de insignias | CNCI</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="top">
+
+        <div class="brand">
+
+            <!-- LOGO INSTITUCIONAL -->
+            <img
+                src="assets/logo-cnci.png"
+                alt="Logo Universidad Virtual CNCI"
+                class="brand-logo"
+            >
+
+            <div class="brand-info">
+                <strong>Catálogo de insignias</strong>
+                <small>Recursos para docentes</small>
+            </div>
+
+        </div>
+
+        <span class="top-note">
+            Biblioteca académica
+        </span>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- PRESENTACIÓN Y BUSCADOR -->
+        <section class="hero">
+
+            <div class="eyebrow">
+                RECURSOS DOCENTES
+            </div>
+
+            <h1>
+                Encuentra y descarga tus insignias
+            </h1>
+
+            <p>
+                Busca una materia para consultar sus insignias,
+                descargar las imágenes en buena calidad y copiar
+                los textos correspondientes.
+            </p>
+
+
+            <!-- BUSCADOR -->
+            <div class="search-wrap">
+
+                <span>⌕</span>
+
+                <input
+                    id="search"
+                    type="search"
+                    placeholder="Buscar por materia, insignia o identificador…"
+                    aria-label="Buscar"
+                >
+
+            </div>
+
+
+            <!-- FILTROS Y CONTADOR -->
+            <div class="filters">
+
+                <span id="count">
+                    Cargando catálogo…
+                </span>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        id="availableOnly"
+                    >
+
+                    Mostrar solo materias con insignias disponibles
+                </label>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATÁLOGO DE MATERIAS -->
+        <section
+            id="catalog"
+            class="catalog"
+            aria-live="polite"
+        ></section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        Catálogo de apoyo para docentes · Universidad Virtual CNCI
+    </footer>
+
+
+    <!-- SCRIPT DEL CATÁLOGO -->
+    <script src="app.js"></script>
+
+</body>
+</html>
