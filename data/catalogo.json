@@ -823,5 +823,302 @@
         "status": "Imagen pendiente"
       }
     ]
+  },
+  {
+    "id": "MAT-026",
+    "code": "I-26",
+    "name": "Análisis socioeconómico y derecho laboral en México",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-076",
+        "type": "Actividad 1",
+        "title": "Analista Sociopolítico & Participación Ciudadana",
+        "description": "Otorgada por analizar la evolución democrática de México y su impacto en la participación ciudadana, diagnosticando barreras estructurales de acceso al empleo y formulando solicitudes colectivas fundamentadas para promover condiciones laborales más justas e incluyentes.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-077",
+        "type": "Actividad 2",
+        "title": "Estratega en Entorno Macroeconómico & Inclusión Laboral",
+        "description": "Otorgada por interpretar variables macroeconómicas, financieras y de perspectiva de género en el mercado de trabajo digital, fundamentando con datos empíricos medidas empresariales orientadas a eliminar brechas y facilitar el acceso equitativo al empleo.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-078",
+        "type": "Proyecto modular e integrador",
+        "title": "Consultor en Derecho Laboral & Compliance Digital",
+        "description": "Máxima distinción del curso, otorgada por auditar expedientes y condiciones laborales en entornos digitales y colectivos conforme a la Ley Federal del Trabajo, formulando protocolos de cumplimiento jurídico y sustentando con excelencia sus propuestas en una destacada defensa ejecutiva en video.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
+  },
+  {
+    "id": "MAT-027",
+    "code": "I-27",
+    "name": "Selected Business Topics",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-079",
+        "type": "Actividad 1",
+        "title": "Global Supply Chain & Market-Entry Strategist",
+        "description": "Awarded for assessing global supply chain disruptions through nearshoring and friendshoring alternatives, comparing international trade frameworks and market access conditions, and designing a data-supported B2B digital entry strategy.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-080",
+        "type": "Actividad 2",
+        "title": "Export Analytics & AI Pilot Specialist",
+        "description": "Awarded for analyzing export shipment performance data, evaluating organizational digital maturity, critically validating AI-generated hypotheses, and designing measurable artificial intelligence pilot tests to optimize cross-border operations.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-081",
+        "type": "Proyecto modular e integrador",
+        "title": "Sustainable Foresight & Global Strategy Consultant",
+        "description": "Highest course distinction, awarded for conducting an ESG gap diagnosis aligned with GRI Standards, constructing 2030 strategic foresight scenarios, formulating a 90-day cross-functional expansion plan, and delivering an outstanding executive video presentation.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
+  },
+  {
+    "id": "MAT-028",
+    "code": "I-28",
+    "name": "Administración basada en evidencia en negocios internacionales",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-082",
+        "type": "Actividad 1",
+        "title": "Estratega en Expansión Global & Mercados",
+        "description": "Otorgada por evaluar con sustento documental la viabilidad de internacionalización de un negocio, priorizando recursos clave, analizando barreras comerciales y competencia exterior, y fundamentando la selección del modo de entrada óptimo a un mercado extranjero.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-083",
+        "type": "Actividad 2",
+        "title": "Gestor Intercultural & Marketing Internacional",
+        "description": "Otorgada por diseñar propuestas de coordinación para equipos multiculturales en entornos remotos con apoyo de inteligencia artificial, estructurar el análisis FODA de expansión y crear campañas de marketing digital adaptadas a las preferencias culturales del mercado meta.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-084",
+        "type": "Proyecto modular e integrador",
+        "title": "Consultor en Negocios Basados en Evidencia",
+        "description": "Máxima distinción del curso, otorgada por fundamentar decisiones de internacionalización en las cuatro fuentes de evidencia del enfoque EBM, diseñar instrumentos de investigación de mercado global y sustentar con excelencia sus estrategias en una destacada defensa ejecutiva en video.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
+  },
+  {
+    "id": "MAT-029",
+    "code": "I-29",
+    "name": "Mecánica y programación para ingeniería",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-085",
+        "type": "Actividad 1",
+        "title": "Analista de Cinemática & Python Científico",
+        "description": "Otorgada por diagnosticar el movimiento de un vehículo autónomo mediante conceptos de cinemática clásica y datos de sensores, estructurando su simulación y visualización gráfica con arreglos de NumPy y Matplotlib para identificar oportunidades de mejora en su desplazamiento.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-086",
+        "type": "Actividad 2",
+        "title": "Especialista en Dinámica & Simulación Energética",
+        "description": "Otorgada por experimentar con las leyes de Newton, ejecutar simulaciones numéricas de vibración mecánica ajustando parámetros de masa y amortiguamiento en Python, y proponer mejoras justificadas para optimizar la eficiencia energética del sistema.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-087",
+        "type": "Proyecto modular e integrador",
+        "title": "Ingeniero en Mecánica Computacional & POO",
+        "description": "Máxima distinción del curso, otorgada por integrar el análisis de colisiones, dinámica rotacional y estabilidad por centro de masa con el modelado de vehículos autónomos mediante programación orientada a objetos en Python, sustentando sus hallazgos en una defensa ejecutiva en video.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
+  },
+  {
+    "id": "MAT-030",
+    "code": "I-30",
+    "name": "Gestión empresarial y herramientas digitales para negocios",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-088",
+        "type": "Actividad 1",
+        "title": "Analista de Negocios Digitales & Excel",
+        "description": "Otorgada por diseñar propuestas de transición hacia ecosistemas y modelos de negocio digitales, estructurando y analizando información comercial mediante tablas dinámicas, indicadores y gráficas en Excel para respaldar decisiones estratégicas.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-089",
+        "type": "Actividad 2",
+        "title": "Estratega en Talento Digital & Marketing",
+        "description": "Otorgada por integrar la inteligencia artificial en la gestión del talento humano con criterio ético, comunicar la cultura organizacional y el employer branding mediante recursos visuales de alto impacto, y estructurar campañas de marketing digital orientadas a métricas.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-090",
+        "type": "Proyecto modular e integrador",
+        "title": "Arquitecto de Transformación Digital & Estrategia",
+        "description": "Máxima distinción del curso, otorgada por integrar productividad con IA generativa, planeación estratégica (FODA y OKRs) y el Business Model Canvas en un plan integral de transformación digital, sustentando sus propuestas e indicadores en una defensa ejecutiva en video.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
+  },
+  {
+    "id": "MAT-031",
+    "code": "I-31",
+    "name": "Strategic Planning of International Business",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-091",
+        "type": "Actividad 1",
+        "title": "International Strategic Analyst",
+        "description": "Awarded for conducting a SWOT and PESTEL-based strategic diagnosis comparing international target markets, evaluating buyer requirements and mission alignment, and testing delivery feasibility under supplier-delay scenarios to recommend a viable pilot market.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-092",
+        "type": "Actividad 2",
+        "title": "Global Entry & Sourcing Strategist",
+        "description": "Awarded for configuring and comparing international market-entry methods and sourcing routes under supplier-delay conditions, balancing cost, lead time, import clearance responsibilities, and buyer compliance requirements for a pilot shipment.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-093",
+        "type": "Proyecto modular e integrador",
+        "title": "Global Operations & Financial Risk Consultant",
+        "description": "Highest course distinction, awarded for designing operational controls and organizational roles, evaluating financial results under adverse exchange rate scenarios, formulating risk-mitigation and digital improvement plans, and delivering a compelling executive video presentation.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
+  },
+  {
+    "id": "MAT-032",
+    "code": "I-32",
+    "name": "Matemáticas Aplicadas y Comunicación en inglés",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-094",
+        "type": "Actividad 1",
+        "title": "Solucionador Lineal & Comunicación Bilingüe",
+        "description": "Otorgada por modelar costos mediante funciones lineales, resolver sistemas de ecuaciones para identificar puntos de equilibrio y justificar la elección más conveniente de proveedores utilizando expresiones básicas con el verbo to be en inglés.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-095",
+        "type": "Actividad 2",
+        "title": "Analista Geométrico-Estadístico & Narrador en Inglés",
+        "description": "Otorgada por describir figuras y cuerpos geométricos en inglés, calcular e interpretar medidas de tendencia central mediante gráficas de asistencia y narrar acontecimientos en pasado simple utilizando conectores de secuencia y estructuras afirmativas, negativas o interrogativas.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-096",
+        "type": "Proyecto modular e integrador",
+        "title": "Comunicador Bilingüe de Datos & Probabilidad",
+        "description": "Máxima distinción del curso, otorgada por recolectar y analizar datos aplicando la regla de Laplace y medidas de tendencia central verificadas con inteligencia artificial, redactar un reporte bilingüe estructurado y sustentar los hallazgos con solvencia en una presentación oral en inglés.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
+  },
+  {
+    "id": "MAT-033",
+    "code": "I-33",
+    "name": "México. Historia, análisis y redacción",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-097",
+        "type": "Actividad 1",
+        "title": "Investigador de Fuentes & Divulgación Histórica",
+        "description": "Otorgada por analizar evidencias y disciplinas auxiliares en el estudio del poblamiento de América, contrastando con rigor explicaciones históricas entre inteligencia artificial y fuentes académicas para comunicar hallazgos en un guion de divulgación.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-098",
+        "type": "Actividad 2",
+        "title": "Redactor de Textos Funcionales & Persuasivos",
+        "description": "Otorgada por elaborar con estructura formal y fuerza persuasiva cartas de solicitud documental, anuncios de convocatoria cultural y discursos inaugurales sobre el encuentro de dos mundos, optimizando la claridad argumentativa con inteligencia artificial.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-099",
+        "type": "Proyecto modular e integrador",
+        "title": "Ensayista & Divulgador de la Herencia Novohispana",
+        "description": "Máxima distinción del curso, otorgada por fundamentar la permanencia y transformación cultural de la Nueva España en tradiciones actuales mediante análisis de fuentes, un ensayo argumentativo y una destacada presentación audiovisual de divulgación.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
+  },
+  {
+    "id": "MAT-034",
+    "code": "I-34",
+    "name": "Exploración geográfica e inglés II",
+    "category": "",
+    "status": "Activa",
+    "badges": [
+      {
+        "id": "INS-100",
+        "type": "Actividad 1",
+        "title": "Explorador Cartográfico & Descripciones Bilingües",
+        "description": "Otorgada por analizar un territorio mediante categorías geográficas y herramientas cartográficas digitales respaldadas por fuentes oficiales, redactando descripciones bilingües en español e inglés con uso preciso de comparativos, superlativos y adjetivos.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-101",
+        "type": "Actividad 2",
+        "title": "Analista Demográfico & Guía de Patrimonio",
+        "description": "Otorgada por interpretar tendencias poblacionales mediante representaciones gráficas, redactar recomendaciones en inglés para la conservación del patrimonio con verbos modales e imperativos, y narrar procesos de transformación del paisaje en pasado con apoyo de inteligencia artificial.",
+        "image": null,
+        "status": "Imagen pendiente"
+      },
+      {
+        "id": "INS-102",
+        "type": "Proyecto modular e integrador",
+        "title": "Estratega Territorial & Propuestas de Futuro",
+        "description": "Máxima distinción del curso, otorgada por delimitar y diagnosticar una problemática local con herramientas geográficas, formular soluciones viables en inglés empleando modales de probabilidad y estructuras de futuro, y sustentar con solvencia sus hallazgos en una destacada defensa audiovisual bilingüe.",
+        "image": null,
+        "status": "Imagen pendiente"
+      }
+    ]
   }
 ]
