@@ -1001,24 +1001,24 @@
         "type": "Actividad 1",
         "title": "International Strategic Analyst",
         "description": "Awarded for conducting a SWOT and PESTEL-based strategic diagnosis comparing international target markets, evaluating buyer requirements and mission alignment, and testing delivery feasibility under supplier-delay scenarios to recommend a viable pilot market.",
-        "image": null,
-        "status": "Imagen pendiente"
+        "image": "assets/insignias/I-31_A1_Strategic Planning of International Business.png",
+        "status": "Disponible"
       },
       {
         "id": "INS-092",
         "type": "Actividad 2",
         "title": "Global Entry & Sourcing Strategist",
         "description": "Awarded for configuring and comparing international market-entry methods and sourcing routes under supplier-delay conditions, balancing cost, lead time, import clearance responsibilities, and buyer compliance requirements for a pilot shipment.",
-        "image": null,
-        "status": "Imagen pendiente"
+        "image": "assets/insignias/I-31_A2_Strategic Planning of International Business.png",
+        "status": "Disponible"
       },
       {
         "id": "INS-093",
         "type": "Proyecto modular e integrador",
         "title": "Global Operations & Financial Risk Consultant",
         "description": "Highest course distinction, awarded for designing operational controls and organizational roles, evaluating financial results under adverse exchange rate scenarios, formulating risk-mitigation and digital improvement plans, and delivering a compelling executive video presentation.",
-        "image": null,
-        "status": "Imagen pendiente"
+        "image": "assets/insignias/I-31_PMI_Strategic Planning of International Business.png",
+        "status": "Disponible"
       }
     ]
   },
@@ -1034,24 +1034,24 @@
         "type": "Actividad 1",
         "title": "Solucionador Lineal & Comunicación Bilingüe",
         "description": "Otorgada por modelar costos mediante funciones lineales, resolver sistemas de ecuaciones para identificar puntos de equilibrio y justificar la elección más conveniente de proveedores utilizando expresiones básicas con el verbo to be en inglés.",
-        "image": null,
-        "status": "Imagen pendiente"
+        "image": "assets/insignias/I-32_A1_Matemáticas Aplicadas y Comunicación en inglés.png",
+        "status": "Disponible"
       },
       {
         "id": "INS-095",
         "type": "Actividad 2",
         "title": "Analista Geométrico-Estadístico & Narrador en Inglés",
         "description": "Otorgada por describir figuras y cuerpos geométricos en inglés, calcular e interpretar medidas de tendencia central mediante gráficas de asistencia y narrar acontecimientos en pasado simple utilizando conectores de secuencia y estructuras afirmativas, negativas o interrogativas.",
-        "image": null,
-        "status": "Imagen pendiente"
+        "image": "assets/insignias/I-32_A2_Matemáticas Aplicadas y Comunicación en inglés.png",
+        "status": "Disponible"
       },
       {
         "id": "INS-096",
         "type": "Proyecto modular e integrador",
         "title": "Comunicador Bilingüe de Datos & Probabilidad",
         "description": "Máxima distinción del curso, otorgada por recolectar y analizar datos aplicando la regla de Laplace y medidas de tendencia central verificadas con inteligencia artificial, redactar un reporte bilingüe estructurado y sustentar los hallazgos con solvencia en una presentación oral en inglés.",
-        "image": null,
-        "status": "Imagen pendiente"
+        "image": "assets/insignias/I-32_PMI_Matemáticas Aplicadas y Comunicación en inglés.png",
+        "status": "Disponible"
       }
     ]
   },
